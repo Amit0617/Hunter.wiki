@@ -10,3 +10,6 @@ However, creating a calendar view, sounds a little bit heavy on the light, fast 
 
 ### What's going on?
 All of the websites aren't parsable simply as they are using javascript for filling the results on their page which makes it necessary to render them in order to read that value. Right now some Google-fu shows that selenium can be used in these cases.  
+***
+[5 Jan 2022]  
+Websites which needed rendering can be parsed now and many websites have been found to be having a request for calling `.json` data consisting of job details which help keep scraping light on resources.
